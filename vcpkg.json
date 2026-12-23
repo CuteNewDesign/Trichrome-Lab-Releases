@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "softloaf-trichrome",
+  "version-string": "0.4",
+  "builtin-baseline": "a0400024711b283056538ac19ced80b91a83c24c",
+  "dependencies": [
+    "lcms",
+    "libraw",
+    "tiff",
+    {
+      "name": "opencv4",
+      "default-features": false,
+      "features": [
+        "fs",
+        "intrinsics",
+        "jpeg",
+        "png",
+        "thread",
+        "tiff",
+        "webp"
+      ]
+    },
+    "qtbase",
+    "qtdeclarative",
+    "qtimageformats",
+    "qtserialport",
+    "qttools"
+  ]
+}

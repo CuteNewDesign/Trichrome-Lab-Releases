@@ -1,0 +1,28 @@
+{
+  "_comment_1": "色卡定义模板。reference_type = 'spectral' (推荐) 或 'xyz_d65'",
+  "_comment_2": "spectral: 每块 36 个反射/透射率值, 380-730nm 每 10nm 一点, 范围 0..1",
+  "_comment_3": "xyz_d65: 每块直接给 [X,Y,Z], D65 光源, 完全漫反射白 Y=1",
+  "_comment_4": "patch_area: 色块阵列在 4 角标记矩形内的归一化位置 (标记在色块区外侧时调整)",
+  "_comment_5": "white_patch_index: 白块的 0-based 索引 (行主序), 标准 ColorChecker = 18",
+  "_comment_6": "完整 24 块光谱数据请用 generate_chart_json.py 从 BabelColor CSV 生成",
+  "version": 1,
+  "name": "ColorChecker Classic 24 (示例模板)",
+  "rows": 4,
+  "cols": 6,
+  "white_patch_index": 18,
+  "sample_ratio": 0.20,
+  "patch_area": { "x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0 },
+  "reference_type": "spectral",
+  "wavelength_start_nm": 380,
+  "wavelength_step_nm": 10,
+  "patches": [
+    {
+      "name": "dark skin (示例, 数据不完整仅示意格式)",
+      "spectral": [0.055, 0.058, 0.061, 0.062, 0.062, 0.062, 0.062, 0.062,
+                   0.062, 0.062, 0.063, 0.065, 0.070, 0.076, 0.079, 0.081,
+                   0.084, 0.091, 0.103, 0.119, 0.134, 0.143, 0.147, 0.151,
+                   0.158, 0.168, 0.179, 0.188, 0.190, 0.186, 0.181, 0.182,
+                   0.187, 0.196, 0.209, 0.221]
+    }
+  ]
+}
