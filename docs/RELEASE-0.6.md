@@ -1,6 +1,6 @@
 # Trichrome Lab 0.6
 
-[下载安装包 · Download installers](https://github.com/qq15024675796-gif/Trichrome-Lab-Releases/releases/tag/v0.6)
+[Download installers · 下载安装包](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases/tag/v0.6)
 
 ## 中文 · 0.6 正式版
 
