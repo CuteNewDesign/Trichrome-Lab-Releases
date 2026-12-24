@@ -1,5 +1,7 @@
 # Trichrome Lab 0.6
 
+[English](docs/WORKSPACE-EN.md) · [RGB 光源校准指南](docs/LIGHT-CALIBRATION-ZH.md) · [返回首页](README.md)
+
 Windows 与 macOS 共用 Studio 工作区。原项目与上游说明见 SOURCE_ATTRIBUTION.md，依赖及许可见 THIRD_PARTY_NOTICES.md。本文优先于包内旧版使用说明。原片只读，不自动反相、不去除片基。本版不需要安装 Adobe DNG Converter 或其他调色软件。
 
 ## 0.6 工作区

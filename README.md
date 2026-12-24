@@ -42,7 +42,10 @@ Control **RGB AIR** over USB. For **RGB PRO**, adjust the light panel manually a
 
 [Quick start · 快速上手](docs/RELEASE-0.6.md)　·　[Report an issue · 问题反馈](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/issues)　·　[Build instructions · 源码构建](BUILD.md)
 
-[Workspace guide · 工作区与三拍配组（中文）](STUDIO-0.5-ZH.md)　·　[Calibration guide · 光源校准指南（中文）](docs/LIGHT-CALIBRATION-ZH.md)
+| English | 中文 |
+| :--- | :--- |
+| [Workspace and three-shot RGB grouping](docs/WORKSPACE-EN.md) | [工作区与三拍配组](STUDIO-0.5-ZH.md) |
+| [RGB light calibration](docs/LIGHT-CALIBRATION-EN.md) | [RGB 光源校准指南](docs/LIGHT-CALIBRATION-ZH.md) |
 
 ## Source and license · 源码与许可
 
