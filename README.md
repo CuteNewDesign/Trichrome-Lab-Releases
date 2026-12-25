@@ -12,6 +12,7 @@ Convert a single RAW capture or combine three exposures taken under red, green a
 | :--- | :--- | :--- |
 | **[Windows x64 · EXE](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases/latest/download/Trichrome-Lab-Windows-x64-Setup.exe)** | Windows 10 (1809+) / Windows 11 | Run the installer.<br>运行安装程序，按提示安装。 |
 | **[macOS Apple Silicon · DMG](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases/latest/download/Trichrome-Lab-macOS-arm64.dmg)** | macOS 14+ · Apple silicon only<br>仅支持 M 系列芯片，不支持 Intel Mac | Drag Trichrome Lab to Applications.<br>打开磁盘映像，将应用拖入“应用程序”。 |
+| **[macOS Intel 兼容版 · DMG](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases/latest/download/Trichrome-Lab-macOS-Intel-Universal2.dmg)** | macOS 14+ · Universal 2<br>Intel Mac / Apple Silicon | On Intel Macs, choose this DMG and drag the app to Applications.<br>Intel Mac 请选择此包，将应用拖入“应用程序”。 |
 
 [Release notes · 版本说明](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases/tag/v0.6)　·　[SHA-256 · 文件校验](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases/latest/download/SHA256SUMS.txt)　·　[All releases · 历史版本](https://github.com/CuteNewDesign/Trichrome-Lab-Releases/releases)
 
